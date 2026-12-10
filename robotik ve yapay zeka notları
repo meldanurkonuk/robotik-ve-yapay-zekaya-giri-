@@ -1,1 +1,77 @@
-robotik ve yapay zeka notları/README.md
+robotik ve yapay zeka notları
+YAPAY ZEKÂYA GİRİŞ
+Ders Notları – 1. Sınıf
+1. Yapay Zekâ (Artificial Intelligence – AI)
+Yapay zekâ, bilgisayarların ve makinelerin insan zekâsına benzer şekilde öğrenme, düşünme, problem çözme, karar verme ve tahmin yapmasını sağlayan teknolojidir.
+
+Yapay zekânın temel amaçları:
+- İnsan zekâsını taklit etmek.
+- Problemleri çözmek.
+- Verileri analiz etmek.
+- Öğrenme ve karar verme yeteneği kazandırmak.
+- İşleri otomatikleştirmek.
+Kullanım alanları: Sağlık, eğitim, ulaşım, robotik, güvenlik ve finans.
+2. Yapay Zekânın Tarihçesi
+Yapay zekânın gelişimi, bilgisayar biliminin ilerlemesiyle başlamıştır.
+Yıl	Gelişme
+1943	Yapay sinir ağlarının ilk matematiksel modelleri oluşturuldu.
+1950	Alan Turing, Turing Testi fikrini ortaya attı.
+1956	John McCarthy, yapay zekâ terimini kullandı.
+1997	IBM Deep Blue, Garry Kasparov'u satrançta yendi.
+2012	Derin öğrenmede önemli gelişmeler yaşandı.
+2016	AlphaGo, Lee Sedol'u yendi.
+2022	ChatGPT kullanıma sunuldu.
+
+Önemli kişiler:
+- Alan Turing: Bilgisayar biliminin öncülerindendir.
+- John McCarthy: Yapay zekâ teriminin öncüsüdür.
+- Geoffrey Hinton: Derin öğrenmenin gelişimine katkı sağlamıştır.
+3. Makine Öğrenmesi (Machine Learning – ML)
+Makine öğrenmesi, bilgisayarların açıkça her kural programlanmadan verilerden öğrenmesini sağlayan yapay zekâ alt dalıdır.
+
+Sistem, geçmiş verileri analiz ederek yeni durumlar hakkında tahmin ve karar üretir.
+
+Makine öğrenmesinin türleri:
+
+3.1. Denetimli Öğrenme (Supervised Learning)
+
+Etiketlenmiş veriler kullanılarak öğrenme gerçekleştirilir.
+
+Örnek: E-postaların spam veya normal olarak sınıflandırılması.
+
+3.2. Denetimsiz Öğrenme (Unsupervised Learning)
+
+Etiketlenmemiş veriler arasındaki benzerlikler ve ilişkiler bulunur.
+
+Örnek: Müşterilerin alışveriş alışkanlıklarına göre gruplandırılması.
+
+3.3. Pekiştirmeli Öğrenme (Reinforcement Learning)
+
+Sistem, yaptığı işlemlerin sonucunda aldığı ödül ve cezalara göre öğrenir.
+
+Örnek: Bir robotun doğru hareketi deneme yanılma yoluyla öğrenmesi.
+4. Derin Öğrenme (Deep Learning – DL)
+Derin öğrenme, makine öğrenmesinin bir alt dalıdır. İnsan beynindeki sinir hücrelerinden esinlenen çok katmanlı yapay sinir ağlarını kullanır.
+
+Büyük miktarda veriyi analiz ederek karmaşık örüntüleri öğrenebilir.
+
+Derin öğrenmenin temel katmanları:
+- Giriş Katmanı (Input Layer): Verilerin sisteme alındığı katmandır.
+- Gizli Katman (Hidden Layer): Verilerin işlendiği ve özelliklerin öğrenildiği katmandır.
+- Çıkış Katmanı (Output Layer): Sistemin sonuç ürettiği katmandır.
+Kullanım alanları:
+- Yüz ve nesne tanıma
+- Ses tanıma
+- Otonom araçlar
+- Görüntü işleme
+- Doğal dil işleme
+- Robotik sistemler
+5. Yapay Zekâ, Makine Öğrenmesi ve Derin Öğrenme İlişkisi
+Bu üç kavram birbiriyle bağlantılıdır.
+- Yapay Zekâ (AI): En geniş kavramdır. Makinelerin akıllı görevler gerçekleştirmesini sağlar.
+- Makine Öğrenmesi (ML): Yapay zekânın alt dalıdır. Verilerden öğrenmeyi sağlar.
+- Derin Öğrenme (DL): Makine öğrenmesinin alt dalıdır. Çok katmanlı yapay sinir ağlarını kullanır.
+Aralarındaki sıralama:
+1. Yapay Zekâ (AI)
+2. Makine Öğrenmesi (ML)
+3. Derin Öğrenme (DL)
